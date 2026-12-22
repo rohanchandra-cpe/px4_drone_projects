@@ -2,7 +2,7 @@ from langchain_ollama import ChatOllama
 from rosa import ROSA, RobotSystemPrompts
 
 # Import your custom tools
-from pretend_rosa_tools import (
+from rosa_test_files.pretend_rosa_tools import (
     read_imu,
     move_forward,
     read_tof_distance,
